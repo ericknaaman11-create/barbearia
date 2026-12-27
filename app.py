@@ -111,4 +111,8 @@ def password():
   conn().execute("UPDATE admins SET password=? WHERE username=?",(generate_password_hash(new),session["admin"]));conn().commit();flash("Senha alterada.")
  else:flash("Senha atual incorreta ou nova senha muito curta.")
  return redirect(url_for("admin"))
-if __name__=="__main__":init();app.run(debug=True)
+init()
+
+if __name__ == "__main__":
+    app.run(debug=False)
+ 
