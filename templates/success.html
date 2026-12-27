@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="plain"><h1>Agendamento recebido.</h1><p>Obrigado, {{f.customer}}. Confira os dados:</p><p><b>Data:</b> {{f.day}} · <b>Horário:</b> {{f.hour}}</p><p><b>Serviços:</b> {{names}}</p><p><b>Total:</b> R$ {{'%.2f'|format(total)|replace('.',',')}}</p><a class="btn" href="/">Voltar</a></section>{% endblock %}
